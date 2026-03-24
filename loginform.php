@@ -1,5 +1,5 @@
 <?php 
-$title = "Home Page";
+$title = "Login Page";
 require_once "./includes/header.php";
 ?>
 
